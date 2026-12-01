@@ -1,5 +1,7 @@
 # Ecommerce Data Platform
 
+**Author:** Sravani Bethelly
+
 Beginner-friendly batch data engineering project using Spark, Hive, and Airflow.
 
 ## What this project does
